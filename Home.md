@@ -3,4 +3,5 @@
 </p>
 
 - [Getting Started (Docker)](https://github.com/hose1021/DevHub/wiki/Getting-Started-(Docker))
-- [FAQ](https://github.com/atel0/AAEmu/wiki/FAQ)
+- [Getting Started (Localy)](https://github.com/hose1021/DevHub/wiki/Getting-Started-(Localy))
+- [FAQ](https://github.com/hose1021/DevHub/wiki/FAQ)

@@ -15,6 +15,10 @@
 ```
 php -r "file_exists('.env') || copy('.env.example', '.env')
 ```
+- Generate the key
+```
+php artisan key:generate
+```
 - Run Dokcer machine, then go from terminal to work folder. After build docker and run containers with one command
 ```
 docker-compose up -d

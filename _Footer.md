@@ -1,1 +1,1 @@
-Join us in [Telegram](https://t.me/devhub_chat) if you have any questions.
+Join us in [Telegram](https://t.me/devhub_chat) ask us on [Github Discussion](https://github.com/hose1021/DevHub/discussions) if you have any questions.

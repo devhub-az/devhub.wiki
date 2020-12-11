@@ -4,5 +4,5 @@
 
 Welcome to the DevHub wiki!
 
-
-> Join us in (Telegram)[asdasd] if you have any questions.
+- [Getting Started](https://docs.google.com/document/d/1bZKLDiDVuuuWGoDpHIq0YMpwNNWLwYv4dLeBTviIbOA/edit?usp=sharing)
+- [FAQ](https://github.com/atel0/AAEmu/wiki/FAQ)

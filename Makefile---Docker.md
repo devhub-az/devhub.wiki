@@ -10,19 +10,19 @@
 
 ### Localy
 #### Install project and run
-```
+```console
  make init
 ```
 #### If devhub installed just run server
-```
+```console
  make up
 ```
 #### For stop server
-```
+```console
  make down
 ```
 #### Restart server
-```
+```console
  make restart
 ```
 

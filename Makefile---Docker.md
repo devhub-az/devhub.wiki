@@ -9,6 +9,11 @@
 ```
 
 ### Localy
+#### Change lines in `.env.example`
+`DB_HOST=127.0.0.1` to `DB_HOST=mysql`
+
+* Copy .env.example to .env
+
 #### Install project and run
 ```console
  make init

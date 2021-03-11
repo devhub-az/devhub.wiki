@@ -1,6 +1,6 @@
 ### Required:
 - Docker
-- Linux or Make installed in windows
+- Linux or Make installed in Windows
 
 ### Github
 - Download the source code from the link above. Make sure to use the latest develop branch from github.

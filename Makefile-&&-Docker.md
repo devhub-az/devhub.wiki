@@ -5,7 +5,14 @@
 ### Github
 - Download the source code from the link above. Make sure to use the latest develop branch from github.
 ```console
- git clone https://github.com/hose1021/DevHub.git
+ git clone https://github.com/hose1021/DevHub.git devhub
+```
+
+### Localy
+
+#### Enter to project
+```console
+ cd devhub
 ```
 
 #### Install project and run
